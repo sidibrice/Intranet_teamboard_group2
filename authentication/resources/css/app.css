@@ -1,3 +1,8 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Make default text color white across the project */
+html, body {
+	@apply text-white;
+}
