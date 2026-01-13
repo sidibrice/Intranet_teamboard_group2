@@ -3,7 +3,7 @@
 @section('content')
 <div class="max-w-3xl mx-auto sm:px-6 lg:px-8 py-8">
     <div class="bg-gray-900 overflow-hidden shadow-sm sm:rounded-lg p-6">
-        <h2 class="text-xl font-semibold text-white">New Post</h2>
+        <h2 class="text-xl font-semibold text-white">New Announcement</h2>
 
         <form method="POST" action="{{ route('posts.store') }}" class="mt-4">
             @csrf

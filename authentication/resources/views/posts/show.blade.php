@@ -9,7 +9,7 @@
         <div class="prose prose-invert text-white">{!! nl2br(e($post->body)) !!}</div>
 
         <div class="mt-4">
-            <a href="{{ route('posts.index') }}" class="px-3 py-2 bg-primary text-white rounded">Back to posts</a>
+            <a href="{{ route('posts.index') }}" class="px-3 py-2 bg-primary text-white rounded">Back to announcements</a>
             @if(Auth::check() && (Auth::id() === $post->user_id || Auth::user()->hasRole('admin') || Auth::user()->hasRole('moderator')))
                 <a href="{{ route('posts.edit', $post) }}" class="px-3 py-2 bg-yellow-600 text-white rounded">Edit</a>
                 <form action="{{ route('posts.destroy', $post) }}" method="POST" class="inline-block" onsubmit="return confirm('Delete this post?');">

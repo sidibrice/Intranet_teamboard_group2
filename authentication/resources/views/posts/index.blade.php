@@ -4,8 +4,8 @@
 <div class="max-w-4xl mx-auto sm:px-6 lg:px-8 py-8">
     <div class="bg-gray-900 overflow-hidden shadow-sm sm:rounded-lg p-6">
         <div class="flex items-center justify-between mb-4">
-            <h2 class="text-xl font-semibold text-white">Posts</h2>
-            <a href="{{ route('posts.create') }}" class="px-3 py-2 bg-primary text-white rounded">New Post</a>
+            <h2 class="text-xl font-semibold text-white">Announcements</h2>
+            <a href="{{ route('posts.create') }}" class="px-3 py-2 bg-primary text-white rounded">New Announcement</a>
         </div>
 
         @foreach($posts as $post)

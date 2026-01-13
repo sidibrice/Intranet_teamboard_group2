@@ -44,7 +44,7 @@
                 <!-- Quick stats / content -->
                 <div class="lg:col-span-2 space-y-6">
                     <div class="mb-4 flex justify-end">
-                        <a href="{{ route('posts.index') }}" class="inline-flex items-center px-4 py-2 bg-primary text-white rounded-md text-sm">Posts</a>
+                        <a href="{{ route('posts.index') }}" class="inline-flex items-center px-4 py-2 bg-primary text-white rounded-md text-sm">Announcements</a>
                     </div>
                     <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg p-6">
                         <h3 class="text-lg font-medium text-gray-900 dark:text-gray-100">Quick Overview</h3>
@@ -52,7 +52,7 @@
 
                         <div class="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-4">
                             <div class="p-4 bg-gray-50 dark:bg-gray-700 rounded-md">
-                                <div class="text-xs text-gray-500">Posts</div>
+                                <div class="text-xs text-gray-500">Announcements</div>
                                 <div class="text-2xl font-bold text-gray-900 dark:text-gray-100">{{ $postsCount ?? 0 }}</div>
                             </div>
                             <div class="p-4 bg-gray-50 dark:bg-gray-700 rounded-md">
@@ -67,7 +67,7 @@
                     </div>
 
                     <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg p-6">
-                        <h3 class="text-lg font-medium text-gray-900 dark:text-gray-100">Recent Posts</h3>
+                        <h3 class="text-lg font-medium text-gray-900 dark:text-gray-100">Recent Announcements</h3>
                         @if(isset($posts) && $posts->count())
                             <div class="mt-4 space-y-3">
                                 @foreach($posts as $p)
@@ -79,7 +79,7 @@
                                 @endforeach
                             </div>
                         @else
-                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">No recent posts yet.</p>
+                            <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">No recent announcements yet.</p>
                         @endif
                     </div>
                 </div>
